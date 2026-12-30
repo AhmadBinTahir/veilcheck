@@ -1,0 +1,13 @@
+{
+  "name": "veilcheck",
+  "version": "0.1.0",
+  "description": "Blocks file writes and shell commands that contain hidden or invisible characters, scans repositories for them, and checks GitHub Actions pins and dependency upgrades against published advisories.",
+  "author": {
+    "name": "Ahmad Bin Tahir",
+    "url": "https://github.com/AhmadBinTahir"
+  },
+  "homepage": "https://github.com/AhmadBinTahir/veilcheck",
+  "repository": "https://github.com/AhmadBinTahir/veilcheck",
+  "license": "MIT",
+  "keywords": ["security", "unicode", "hidden-text", "trojan-source", "supply-chain", "github-actions", "dependencies"]
+}

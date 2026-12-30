@@ -1,0 +1,11 @@
+{
+  "name": "veilcheck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code plugin: block hidden characters in file writes and commands, and check GitHub Actions pins and dependency upgrades.",
+  "license": "MIT",
+  "author": "Ahmad Bin Tahir",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "ahmadbintahir",
+  "owner": {
+    "name": "Ahmad Bin Tahir",
+    "url": "https://github.com/AhmadBinTahir"
+  },
+  "description": "Security plugins by Ahmad Bin Tahir",
+  "plugins": [
+    {
+      "name": "veilcheck",
+      "source": "./",
+      "description": "Blocks hidden characters in file writes and commands, and checks GitHub Actions pins and dependency upgrades against published advisories.",
+      "version": "0.1.0",
+      "category": "security",
+      "tags": ["security", "unicode", "supply-chain"]
+    }
+  ]
+}
